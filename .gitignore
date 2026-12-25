@@ -1,0 +1,22 @@
+# Arduino IDE
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+build/
+.cache/
+
+# Local secrets and machine-specific configuration
+secrets.h
+config.local.h
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
